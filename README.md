@@ -9,6 +9,10 @@
 - [Smart GPU Switcher](https://miraksalama.github.io/smart-gpu-switcher/) · [Repository](https://github.com/MirakSalama/Smart-GPU-Switcher)
 - [Timezone Switcher](https://miraksalama.github.io/timezone-switcher/) · [Repository](https://github.com/MirakSalama/TimezoneSwitcher)
 
+## Silicon Lab
+
+[Open the interactive XDNA 1 replay](https://miraksalama.github.io/silicon-lab/). The self-contained [research copy](https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/silicon/index.html) is the source. Keep the website copy identical to it. Add measured results to the experiment log before linking a new replay.
+
 ## Publishing
 
 GitHub Pages serves the root of the main branch. Keep each project’s title, description, structured data, canonical URL and directory entry consistent. Update sitemap.xml when adding or retiring a page. The public text key at the site root proves host control to IndexNow.

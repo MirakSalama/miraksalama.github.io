@@ -15,4 +15,4 @@
 
 ## Publishing
 
-GitHub Pages serves the root of the main branch. Keep each project’s title, description, structured data, canonical URL and directory entry consistent. Update sitemap.xml when adding or retiring a page. The public text key at the site root proves host control to IndexNow.
+GitHub Pages serves the root of the main branch. Keep each project’s title, description, structured data, canonical URL and directory entry consistent. When adding or retiring a page, update `sitemap.xml` and its plain-text copy `sitemap.txt` together. The latter contains one canonical URL per line. The public text key at the site root proves host control to IndexNow.

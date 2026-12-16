@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miraksalama.github.io/sitemap.xml

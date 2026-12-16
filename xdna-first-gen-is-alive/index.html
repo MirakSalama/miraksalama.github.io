@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XDNA First Gen Is Alive | AMD XDNA 1 benchmarks and experiments</title>
+<meta name="description" content="AMD Ryzen AI XDNA 1 benchmarks on a Ryzen 5 8645HS. Compare NPU arithmetic, memory bandwidth and LFM3 generation across 8, 16 and 20 tiles.">
+<link rel="canonical" href="https://miraksalama.github.io/xdna-first-gen-is-alive/">
+<meta property="og:title" content="XDNA First Gen Is Alive | AMD XDNA 1 benchmarks and experiments">
+<meta property="og:description" content="AMD Ryzen AI XDNA 1 benchmarks on a Ryzen 5 8645HS. Compare NPU arithmetic, memory bandwidth and LFM3 generation across 8, 16 and 20 tiles.">
+<meta property="og:url" content="https://miraksalama.github.io/xdna-first-gen-is-alive/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Karim Salama">
+<link rel="icon" href="/ks.svg" type="image/svg+xml">
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"XDNA First Gen Is Alive","description":"AMD Ryzen AI XDNA 1 benchmarks on a Ryzen 5 8645HS. Compare NPU arithmetic, memory bandwidth and LFM3 generation across 8, 16 and 20 tiles.","url":"https://miraksalama.github.io/xdna-first-gen-is-alive/","author":{"@type":"Person","name":"Karim Salama","url":"https://github.com/MirakSalama"},"@type":"Article","headline":"XDNA First Gen Is Alive | AMD XDNA 1 benchmarks and experiments","mainEntityOfPage":"https://miraksalama.github.io/xdna-first-gen-is-alive/","isBasedOn":"https://github.com/MirakSalama/xdna-first-gen-is-alive"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="/"><img src="/ks.svg" alt="" width="34" height="34"> Karim Salama</a>
+<nav aria-label="Main"><a href="/#projects">Projects</a><a href="https://github.com/MirakSalama">GitHub <span aria-hidden="true" class="arrow">↗</span></a>
+<button type="button" class="toggle" id="theme"><svg viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="1.45" fill="none"><circle cx="10" cy="10" r="8"/><path d="M10 2a8 8 0 0 0 0 16z" fill="currentColor"/></svg><span class="light">Light</span><span class="dark">Dark</span></button></nav></header>
+<main id="main"><a class="back" href="/#projects">← All projects</a>
+<div class="hero inner"><div><p class="eyebrow">AMD Ryzen AI / 03</p>
+<h1>XDNA First Gen Is Alive</h1><p class="kicker">AMD XDNA 1 benchmarks and experiments</p><p class="lead">This is my lab notebook for the first-generation AMD Ryzen AI NPU. It records what ran, how I checked it and which ideas slowed the hardware down.</p>
+<div class="actions"><a href="https://github.com/MirakSalama/xdna-first-gen-is-alive" class="go">View on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/MirakSalama/xdna-first-gen-is-alive/#record-book">Record book <span aria-hidden="true" class="arrow">↗</span></a></div></div>
+<figure><svg viewBox="0 0 480 292" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".85" fill="#3b6669"/></pattern><radialGradient id="bg"><stop stop-color="#1c4750"/><stop offset="1" stop-color="#0c1c22"/></radialGradient><linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a5ffe8"/><stop offset=".48" stop-color="#48d5bd"/><stop offset="1" stop-color="#3a8bae"/></linearGradient></defs>
+<path fill="url(#bg)" d="M0 0h480v292H0z"/><path fill="url(#grid)" d="M0 0h480v292H0z" opacity=".65"/>
+<g stroke="#486970" stroke-width="1.5" fill="none"><path d="M14 20h12m-6-6v12M454 20h12m-6-6v12M14 272h12m-6-6v12M454 272h12m-6-6v12"/></g><defs><g id="trace" fill="none" stroke="#47888b"><path d="M0 0h35l39 -39h60m-134 48h40l38 -38h69M0 18h48l30 -30h45M0 27h54l20 -20h60M0 36h68l12 -12h65M0 45h120"/><g fill="#9cead7"><circle cx="134" cy="-39" r="2"/><circle cx="123" cy="-12" r="2"/><circle cx="120" cy="45" r="2"/></g></g><g id="tile"><rect width="36" height="32" rx="3" fill="url(#shine)" stroke="#a8efd9"/><path fill="#0b303e" d="M4 4h15v15H4zm18 0h3v15h-3zm5 0h4v15h-4zM4 22h27v2H4zm0 4h27v2H4z"/><path fill="#62c4ad" d="M7 7h9v9H7z"/></g></defs>
+<use href="#trace" transform="translate(365 94)"/><use href="#trace" transform="translate(115 94) scale(-1 1)"/><use href="#trace" transform="translate(365 198) scale(1 -1)"/><use href="#trace" transform="translate(115 198) scale(-1 -1)"/>
+<rect x="111" y="38" width="258" height="216" rx="12" fill="#09171e" stroke="#5d9294" stroke-width="2"/>
+<path stroke="#ebb982" stroke-width="6" stroke-dasharray="3 5" d="M125 47h230M125 245h230M119 60v171M361 60v171"/>
+<rect x="128" y="56" width="224" height="180" rx="5" fill="#14353e" stroke="#2f676c"/>
+<use href="#tile" x="138" y="65"/><use href="#tile" x="180" y="65"/><use href="#tile" x="222" y="65"/><use href="#tile" x="264" y="65"/><use href="#tile" x="306" y="65"/><use href="#tile" x="138" y="103"/><use href="#tile" x="180" y="103"/><use href="#tile" x="222" y="103"/><use href="#tile" x="264" y="103"/><use href="#tile" x="306" y="103"/><use href="#tile" x="138" y="141"/><use href="#tile" x="180" y="141"/><use href="#tile" x="222" y="141"/><use href="#tile" x="264" y="141"/><use href="#tile" x="306" y="141"/><use href="#tile" x="138" y="179"/><use href="#tile" x="180" y="179"/><use href="#tile" x="222" y="179"/><use href="#tile" x="264" y="179"/><use href="#tile" x="306" y="179"/>
+<rect x="138" y="217" rx="1" width="36" height="9" fill="#ebba84"/><rect x="180" y="217" rx="1" width="36" height="9" fill="#ebba84"/><rect x="222" y="217" rx="1" width="36" height="9" fill="#ebba84"/><rect x="264" y="217" rx="1" width="36" height="9" fill="#ebba84"/><rect x="306" y="217" rx="1" width="36" height="9" fill="#ebba84"/></svg><figcaption>XDNA 1<span>5 columns × 4 tiles</span></figcaption></figure></div>
+<div class="detail"><section><h2>Three results worth comparing</h2><ol><li>Experiment 163 changed most LFM3 calculations to eight-bit arithmetic. Across six turns, generation rose from 10.41 to 16.02 tokens per second. The answers retained the checked facts, though the wording changed.</li>
+<li>Experiment 165 replayed the transfers with the model math removed. Moving the data and coordinating the tiles still took 54.3 milliseconds per step. A 20-token-per-second reply would allow only 50.</li>
+<li>Experiment 169 kept the inputs close to the tiles. All 20 reached 17.92 peak TOPS with eight-bit inputs and weights, and 35.86 peak TOPS with four-bit weights and eight-bit inputs.</li></ol></section>
+<aside><h2 class="eyebrow">Reading the numbers</h2><p>The grid shows the 20 compute tiles in five columns. The peak arithmetic test reuses local data. A conversation repeatedly needs fresh model weights, so doubling the peak operations needn’t double the reply speed.</p><a class="related" href="/phoenix-ai/">Explore Phoenix AI <span class="arrow">→</span></a></aside></div></main>
+<footer><span>© Karim Salama</span><a href="https://github.com/MirakSalama/MirakSalama">GitHub profile <span aria-hidden="true" class="arrow">↗</span></a><a href="https://github.com/MirakSalama/miraksalama.github.io">Site source <span aria-hidden="true" class="arrow">↗</span></a></footer>
+</body></html>

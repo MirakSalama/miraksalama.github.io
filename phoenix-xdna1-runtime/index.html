@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phoenix XDNA 1 Runtime | GGUF acceleration for Bionic on Windows</title>
+<meta name="description" content="Use AMD Ryzen AI XDNA 1 in Bionic on Windows. Learn where the Phoenix runtime accelerates GGUF prompt processing and how its latency compares with the CPU.">
+<link rel="canonical" href="https://miraksalama.github.io/phoenix-xdna1-runtime/">
+<meta property="og:title" content="Phoenix XDNA 1 Runtime | GGUF acceleration for Bionic on Windows">
+<meta property="og:description" content="Use AMD Ryzen AI XDNA 1 in Bionic on Windows. Learn where the Phoenix runtime accelerates GGUF prompt processing and how its latency compares with the CPU.">
+<meta property="og:url" content="https://miraksalama.github.io/phoenix-xdna1-runtime/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Karim Salama">
+<link rel="icon" href="/ks.svg" type="image/svg+xml">
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Phoenix XDNA 1 Runtime","description":"Use AMD Ryzen AI XDNA 1 in Bionic on Windows. Learn where the Phoenix runtime accelerates GGUF prompt processing and how its latency compares with the CPU.","url":"https://miraksalama.github.io/phoenix-xdna1-runtime/","author":{"@type":"Person","name":"Karim Salama","url":"https://github.com/MirakSalama"},"@type":"SoftwareSourceCode","codeRepository":"https://github.com/MirakSalama/phoenix-xdna1-runtime","runtimePlatform":"Windows","targetProduct":{"@type":"SoftwareApplication","name":"Phoenix XDNA 1 Runtime","operatingSystem":"Windows","applicationCategory":"DeveloperApplication"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="/"><img src="/ks.svg" alt="" width="34" height="34"> Karim Salama</a>
+<nav aria-label="Main"><a href="/#projects">Projects</a><a href="https://github.com/MirakSalama">GitHub <span aria-hidden="true" class="arrow">↗</span></a>
+<button type="button" class="toggle" id="theme"><svg viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="1.45" fill="none"><circle cx="10" cy="10" r="8"/><path d="M10 2a8 8 0 0 0 0 16z" fill="currentColor"/></svg><span class="light">Light</span><span class="dark">Dark</span></button></nav></header>
+<main id="main"><a class="back" href="/#projects">← All projects</a>
+<div class="hero inner"><div><p class="eyebrow">AMD Ryzen AI / 02</p>
+<h1>Phoenix XDNA 1 Runtime</h1><p class="kicker">GGUF acceleration for Bionic on Windows</p><p class="lead">The runtime lets Bionic use a first-generation Ryzen AI NPU for supported llama.cpp calculations. You can keep the GGUF model in your existing library.</p>
+<div class="actions"><a href="https://github.com/MirakSalama/phoenix-xdna1-runtime" class="go">View on GitHub <span aria-hidden="true">↗</span></a><a href="https://github.com/MirakSalama/phoenix-xdna1-runtime/releases/latest">Latest release <span aria-hidden="true" class="arrow">↗</span></a></div></div>
+<figure><svg viewBox="0 0 480 292" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".85" fill="#3b6669"/></pattern><radialGradient id="bg"><stop stop-color="#1c4750"/><stop offset="1" stop-color="#0c1c22"/></radialGradient><linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a5ffe8"/><stop offset=".48" stop-color="#48d5bd"/><stop offset="1" stop-color="#3a8bae"/></linearGradient></defs>
+<path fill="url(#bg)" d="M0 0h480v292H0z"/><path fill="url(#grid)" d="M0 0h480v292H0z" opacity=".65"/>
+<g stroke="#486970" stroke-width="1.5" fill="none"><path d="M14 20h12m-6-6v12M454 20h12m-6-6v12M14 272h12m-6-6v12M454 272h12m-6-6v12"/></g><path stroke="#78e3cf" stroke-width="3" fill="none" d="M70 56h64l60 40h155"/><circle cx="70" cy="56" r="6" fill="#79caba"/><rect x="346" y="87" width="58" height="18" rx="3" fill="url(#shine)"/><path stroke="#78e3cf" stroke-width="3" fill="none" d="M70 92h81l60 40h138"/><circle cx="70" cy="92" r="6" fill="#79caba"/><rect x="346" y="123" width="58" height="18" rx="3" fill="url(#shine)"/><path stroke="#78e3cf" stroke-width="3" fill="none" d="M70 128h98l60 40h121"/><circle cx="70" cy="128" r="6" fill="#79caba"/><rect x="346" y="159" width="58" height="18" rx="3" fill="url(#shine)"/><path stroke="#78e3cf" stroke-width="3" fill="none" d="M70 164h115l60 -40h104"/><circle cx="70" cy="164" r="6" fill="#79caba"/><rect x="346" y="115" width="58" height="18" rx="3" fill="url(#shine)"/><path stroke="#f0be86" stroke-width="3" fill="none" d="M70 200h132l60 -40h87"/><circle cx="70" cy="200" r="6" fill="#79caba"/><rect x="346" y="151" width="58" height="18" rx="3" fill="url(#shine)"/><path stroke="#f0be86" stroke-width="3" fill="none" d="M70 236h149l60 -40h70"/><circle cx="70" cy="236" r="6" fill="#79caba"/><rect x="346" y="187" width="58" height="18" rx="3" fill="url(#shine)"/></svg><figcaption>Prompt processing<span>GGUF</span></figcaption></figure></div>
+<div class="detail"><section><h2>When the runtime helps</h2><ol><li>Start with a supported model on a Windows x64 Phoenix or Hawk Point laptop. Check the release notes for the required Bionic engine version.</li>
+<li>Compare the time until the first answer appears using the same document and model. Reading the document and generating the reply use different parts of the engine.</li>
+<li>Check the runtime log to confirm offloading. Some operations stay on the CPU, and optional configurations also use Radeon graphics.</li></ol></section>
+<aside><h2 class="eyebrow">Document benchmark</h2><p>In the version 0.4.0 document test on a Ryzen 5 8645HS, LFM3 1.7B took 4.24 seconds to show the first answer with NPU assistance, down from 7.93 seconds on the CPU. The test used four warm prompts of roughly 1,000 tokens each.</p><a class="related" href="/xdna-first-gen-is-alive/">Explore XDNA First Gen Is Alive <span class="arrow">→</span></a></aside></div></main>
+<footer><span>© Karim Salama</span><a href="https://github.com/MirakSalama/MirakSalama">GitHub profile <span aria-hidden="true" class="arrow">↗</span></a><a href="https://github.com/MirakSalama/miraksalama.github.io">Site source <span aria-hidden="true" class="arrow">↗</span></a></footer>
+</body></html>

@@ -15,6 +15,9 @@
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","name":"XDNA First Gen Is Alive","description":"AMD Ryzen AI XDNA 1 benchmarks on a Ryzen 5 8645HS. Compare NPU arithmetic, memory bandwidth and LFM3 generation across 8, 16 and 20 tiles.","url":"https://miraksalama.github.io/xdna-first-gen-is-alive/","author":{"@type":"Person","name":"Karim Salama","url":"https://github.com/MirakSalama"},"@type":"Article","headline":"XDNA First Gen Is Alive | AMD XDNA 1 benchmarks and experiments","mainEntityOfPage":"https://miraksalama.github.io/xdna-first-gen-is-alive/","isBasedOn":"https://github.com/MirakSalama/xdna-first-gen-is-alive"}</script>
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="XDNA First Gen Is Alive | AMD XDNA 1 benchmarks and experiments">
+<meta name="twitter:description" content="AMD Ryzen AI XDNA 1 benchmarks on a Ryzen 5 8645HS. Compare NPU arithmetic, memory bandwidth and LFM3 generation across 8, 16 and 20 tiles.">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,6 +42,6 @@
 <li>Experiment 165 replayed the transfers with the model math removed. Moving the data and coordinating the tiles still took 54.3 milliseconds per step. A 20-token-per-second reply would allow only 50.</li>
 <li>Experiment 169 kept the inputs close to the tiles. All 20 reached 17.92 peak TOPS with eight-bit inputs and weights, and 35.86 peak TOPS with four-bit weights and eight-bit inputs.</li>
 <li>Experiment 170 skipped a known block of zero weights. The same calculation took 2.62 milliseconds instead of 5.00. Finding those zeros in a real model would add work.</li></ol></section>
-<aside><h2 class="eyebrow">Reading the numbers</h2><p>The grid shows the 20 compute tiles in five columns. The peak arithmetic test reuses local data. A conversation repeatedly needs fresh model weights, so doubling the peak operations needn’t double the reply speed.</p><a class="related" href="/phoenix-ai/">Explore Phoenix AI <span class="arrow">→</span></a></aside></div></main>
+<aside><h2 class="eyebrow">Reading the numbers</h2><p>The grid shows the 20 compute tiles in five columns. The peak arithmetic test reuses local data. A conversation repeatedly needs fresh model weights, so doubling the peak operations needn’t double the reply speed.</p><a class="related" href="/phoenix-ai/">Explore Phoenix AI <span class="arrow">→</span></a><a class="related" href="/phoenix-core/">Phoenix Core and Flow <span aria-hidden="true">→</span></a></aside></div></main>
 <footer><span>© Karim Salama</span><a href="https://github.com/MirakSalama/MirakSalama">GitHub profile <span aria-hidden="true" class="arrow">↗</span></a><a href="https://github.com/MirakSalama/miraksalama.github.io">Site source <span aria-hidden="true" class="arrow">↗</span></a></footer>
 </body></html>

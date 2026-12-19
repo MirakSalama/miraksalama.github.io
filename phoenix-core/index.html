@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phoenix Core | Local AI inference on AMD XDNA 1 NPUs</title>
+<meta name="description" content="Explore Phoenix Core for Windows, an AMD Ryzen AI runtime for XDNA 1. See NPU scheduling, local API support and measured LFM3 results with Phoenix Breath 2.0.">
+<link rel="canonical" href="https://miraksalama.github.io/phoenix-core/">
+<meta property="og:title" content="Phoenix Core | Local AI inference on AMD XDNA 1 NPUs">
+<meta property="og:description" content="Explore Phoenix Core for Windows, an AMD Ryzen AI runtime for XDNA 1. See NPU scheduling, local API support and measured LFM3 results with Phoenix Breath 2.0.">
+<meta property="og:url" content="https://miraksalama.github.io/phoenix-core/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Karim Salama">
+<link rel="icon" href="/ks.svg" type="image/svg+xml">
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Phoenix Core","description":"Explore Phoenix Core for Windows, an AMD Ryzen AI runtime for XDNA 1. See NPU scheduling, local API support and measured LFM3 results with Phoenix Breath 2.0.","url":"https://miraksalama.github.io/phoenix-core/","author":{"@type":"Person","name":"Karim Salama","url":"https://github.com/MirakSalama"},"@type":"SoftwareSourceCode","codeRepository":"https://github.com/MirakSalama/phoenix-core","runtimePlatform":"Windows","targetProduct":{"@type":"SoftwareApplication","name":"Phoenix Core","operatingSystem":"Windows","applicationCategory":"DeveloperApplication","softwareVersion":"Phase 6 preview"},"programmingLanguage":["Python","C++","C#"],"keywords":"AMD XDNA 1, Hawk Point, Windows, local AI inference, NPU, Ryzen AI, Phoenix Flow"}</script>
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Phoenix Core | Local AI inference on AMD XDNA 1 NPUs">
+<meta name="twitter:description" content="Explore Phoenix Core for Windows, an AMD Ryzen AI runtime for XDNA 1. See NPU scheduling, local API support and measured LFM3 results with Phoenix Breath 2.0.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="/"><img src="/ks.svg" alt="" width="34" height="34"> Karim Salama</a>
+<nav aria-label="Main"><a href="/#projects">Projects</a><a href="https://github.com/MirakSalama">GitHub <span aria-hidden="true" class="arrow">↗</span></a>
+<button type="button" class="toggle" id="theme"><svg viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="1.45" fill="none"><circle cx="10" cy="10" r="8"/><path d="M10 2a8 8 0 0 0 0 16z" fill="currentColor"/></svg><span class="light">Light</span><span class="dark">Dark</span></button></nav></header>
+<main id="main"><a class="back" href="/#projects">← All projects</a>
+<div class="hero inner"><div><p class="eyebrow">AMD Ryzen AI / 04</p>
+<h1>Phoenix Core</h1>
+<p class="kicker">A local AI runtime for first-generation AMD XDNA NPUs</p>
+<p class="lead">How much faster can the same laptop answer a question if it reads each source only once? Phoenix Core runs language and vision models on Windows. Its local API lets other apps use the NPU too.</p>
+<div class="actions"><a href="https://github.com/MirakSalama/phoenix-core" class="go">View on GitHub <span aria-hidden="true">↗</span></a><a href="/silicon-lab/">Explore Silicon Lab <span aria-hidden="true">→</span></a></div></div>
+<figure><svg viewBox="0 0 480 292" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="plotTitle plotDesc">
+<title id="plotTitle">Uncached input across six LFM3 tasks</title><desc id="plotDesc">Phase 5.1 processed 548 tokens. Phase 6 processed 372, a saving of 176 tokens.</desc>
+<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#31515a"/></pattern></defs>
+<rect width="480" height="292" fill="url(#dots)"/>
+<g font-family="ui-monospace,Consolas,monospace" fill="#e1efed">
+<text x="32" y="41" font-size="14" letter-spacing="1.4" fill="#a5c7c9">UNCACHED INPUT / TOKENS</text>
+<path d="M32 58H448" stroke="#34515a"/>
+<g font-size="17"><text x="32" y="91">Phase 5.1</text><text x="448" y="91" text-anchor="end">548</text>
+<text x="32" y="171">Phase 6</text><text x="448" y="171" text-anchor="end" fill="#93ebd7">372</text></g>
+<rect x="32" y="106" width="416" height="25" rx="4" fill="#92acb8"/>
+<rect x="32" y="186" width="416" height="25" rx="4" fill="#243e47"/>
+<rect x="32" y="186" width="282.39" height="25" rx="4" fill="#73e1c6"/>
+<path d="M315 221v6h132v-6" fill="none" stroke="#efbd86"/>
+<text x="447" y="257" font-size="17" fill="#efbd86" text-anchor="end">176 tokens saved</text></g></svg>
+<figcaption>LFM3 1.7B <span>Six tasks · NPU only</span></figcaption></figure></div>
+<div class="detail"><section><h2>Where the time went</h2>
+<p>On a Ryzen 5 8645HS, the same six tasks took <strong>10.15 seconds</strong> in Phase 6, down from 13.87 seconds in Phase 5.1. Peak worker memory stayed at 2,016.6 MiB.</p>
+<p>Two prompts included three copies of the same source. Removing the repeats accounted for most of the savings. All six visible answers stayed the same. Five met the exact wording requested.</p>
+<p>This replay measured response time with a warm model. It doesn’t establish faster raw token generation or a general speedup on other prompts.</p>
+<a class="related" href="https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/PHASE6.md">Read the test method and results <span aria-hidden="true">↗</span></a></section>
+<aside><h2 class="eyebrow">Development preview</h2>
+<p>Phoenix Flow selects a tested tile layout. Breath 2.0 checks whether the prompt leaves room for an answer. The terminal can switch from eight tiles for a greeting to twenty for a longer task.</p>
+<p>You can replay the report offline. Live inference needs the matching models, compiled device programs and AMD XRT.</p>
+<a class="related" href="/phoenix-ai/">Phoenix AI desktop app <span aria-hidden="true">→</span></a>
+<a class="related" href="/xdna-first-gen-is-alive/">XDNA 1 research archive <span aria-hidden="true">→</span></a></aside></div></main>
+<footer><span>© Karim Salama</span><a href="https://github.com/MirakSalama/MirakSalama">GitHub profile <span aria-hidden="true" class="arrow">↗</span></a><a href="https://github.com/MirakSalama/miraksalama.github.io">Site source <span aria-hidden="true" class="arrow">↗</span></a></footer>
+</body></html>

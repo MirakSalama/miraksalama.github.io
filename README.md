@@ -1,6 +1,6 @@
 # Karim Salama’s project directory
 
-[Explore the seven projects](https://miraksalama.github.io/) or browse the [GitHub profile](https://github.com/MirakSalama). The site runs on GitHub Pages with static HTML, CSS and a small theme switch. All project text and links work without JavaScript.
+[Personal website](https://miraksalama.github.io/) · [Project directory](https://miraksalama.github.io/#projects) or browse the [GitHub profile](https://github.com/MirakSalama). The site runs on GitHub Pages with static HTML, CSS and a small theme switch. All project text and links work without JavaScript.
 
 - [Phoenix AI](https://miraksalama.github.io/phoenix-ai/) · [Repository](https://github.com/MirakSalama/Phoenix-AI)
 - [Phoenix Core](https://miraksalama.github.io/phoenix-core/) · [Repository](https://github.com/MirakSalama/phoenix-core)

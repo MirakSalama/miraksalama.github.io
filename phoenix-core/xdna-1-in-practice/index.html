@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What can you actually run on a first-gen Ryzen AI NPU?</title>
+<meta name="description" content="What ran on the Ryzen 5 8645HS NPU, what still runs on the CPU, and what it would take to turn an XDNA 1 demo into something useful.">
+<link rel="canonical" href="https://miraksalama.github.io/phoenix-core/xdna-1-in-practice/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What can you actually run on a first-gen Ryzen AI NPU?">
+<meta property="og:description" content="What ran on the Ryzen 5 8645HS NPU, what still runs on the CPU, and what it would take to turn an XDNA 1 demo into something useful.">
+<meta property="og:url" content="https://miraksalama.github.io/phoenix-core/xdna-1-in-practice/">
+<meta property="og:site_name" content="Karim Salama">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/ks.svg" type="image/svg+xml">
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"What can you actually run on a first-gen Ryzen AI NPU?","description":"What ran on the Ryzen 5 8645HS NPU, what still runs on the CPU, and what it would take to turn an XDNA 1 demo into something useful.","mainEntityOfPage":"https://miraksalama.github.io/phoenix-core/xdna-1-in-practice/","datePublished":"2026-12-19","author":{"@type":"Organization","name":"Phoenix project","url":"https://miraksalama.github.io/phoenix-core/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="/"><img src="/ks.svg" alt="" width="34" height="34"> Karim Salama</a>
+<nav aria-label="Main"><a href="/#projects">Projects</a><a href="https://github.com/MirakSalama">GitHub <span aria-hidden="true" class="arrow">↗</span></a>
+<button type="button" class="toggle" id="theme"><svg viewBox="0 0 20 20" aria-hidden="true" stroke="currentColor" stroke-width="1.45" fill="none"><circle cx="10" cy="10" r="8"/><path d="M10 2a8 8 0 0 0 0 16z" fill="currentColor"/></svg><span class="light">Light</span><span class="dark">Dark</span></button></nav></header>
+<main id="main">
+<a class="back" href="/phoenix-core/">← Phoenix Core</a>
+<article>
+<div class="hero inner">
+<div><p class="eyebrow">XDNA 1 field note · <time datetime="2026-12-19">Dec 19, 2026</time></p>
+<h1>What can you actually run on a first-gen Ryzen AI NPU?</h1>
+<p class="lead">A Ryzen 5 8645HS can run a small language model on its NPU. Getting from that demo to something you’d use every day is the part worth figuring out together.</p>
+<div class="actions"><a class="go" href="https://github.com/MirakSalama/phoenix-core/issues/1">Join the XDNA 1 working group <span aria-hidden="true">↗</span></a><a href="https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/PHASE6.md">Read the benchmark <span aria-hidden="true">↗</span></a></div></div>
+</div>
+<div class="detail"><section aria-label="XDNA 1 results and limitations">
+<h2>What actually ran</h2>
+<p>On Windows, the <a href="/phoenix-core/">Phoenix Core</a> development build ran LFM3 1.7B on the Ryzen 5 8645HS NPU. The NPU did the model arithmetic. The CPU still did scheduling, tokenization, I/O and verification. Those are different jobs: seeing CPU activity doesn’t mean the model fell back to the CPU.</p>
+<p>In one warm six-task replay, total response time went from <strong>13.87 to 10.15 seconds</strong>. Two prompts contained repeated copies of a source; those tasks went from <strong>7.34 to 3.61 seconds combined</strong> after identical copies were removed. The other four took essentially the same time, and the six visible answers didn’t change. That’s a small, useful result about processing less input, not evidence of faster raw token generation or a win over the GPU. <a href="https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/PHASE6.md">See the method and caveats.</a></p>
+<h2>What still runs elsewhere</h2>
+<p>The separate <a href="/phoenix-ai/">Phoenix AI desktop preview</a> can use an XDNA 1 encoder for Parakeet dictation, with a CPU fallback. Kokoro speech output runs on the CPU. Phoenix AI also has separate CPU and GPU chat workers. Phoenix Core’s validated NPU path isn’t a universal fallback for arbitrary models: it rejects unsupported models and operations. Live runs need AMD XRT, matching model exports and compiled device programs. Cloning the source isn’t enough.</p>
+<p>That’s a Windows result, not a Linux compatibility claim. <a href="https://github.com/Scottcjn/open-xdna">open-xdna</a> separately documents first-gen Linux bring-up and verified matrix multiplication. And AMD has supplied XDNA tooling: its <a href="https://ryzenai.docs.amd.com/en/1.2/">Ryzen AI Software 1.2 docs</a> describe NPU deployment. A driver or a successful kernel test still doesn’t tell you whether your app can run end to end.</p>
+<h2>What would you use it for?</h2>
+<p>Offline dictation, searchable PDFs, or something we haven’t thought of? <strong>What would you actually use your NPU for, and what’s stopping you today?</strong> If you already have an experiment running, a link and one note on what still runs elsewhere would help just as much.</p>
+<p>We’re looking for one workload people actually want and a way to reproduce it. The goal is to work with other XDNA 1 owners and builders, then show AMD what works and ask for the specific support that’s still missing. You don’t need to install Phoenix to join.</p>
+<a class="related" href="https://github.com/MirakSalama/phoenix-core/issues/1">Tell us what you’d use it for on GitHub <span aria-hidden="true">↗</span></a>
+</section>
+<aside><h2 class="eyebrow">What to include</h2><p>Your exact Ryzen chip, Windows or Linux version, the workload you want, and the first thing that blocked you.</p>
+<h2 class="eyebrow">Credits</h2><p>Phoenix’s first XDNA 1 chat worker and dictation work build on <a href="https://github.com/AbhiramJayasankar/ryzenai-npu-lab">Abhiram Jayasankar’s Ryzen AI NPU Lab</a>. See the <a href="https://github.com/MirakSalama/phoenix-core#credits-and-license-scope">project credits and license scope</a>.</p>
+<p>This project note was drafted with AI from the published test records.</p></aside></div>
+</article></main>
+<footer><span>© Karim Salama</span><a href="https://github.com/MirakSalama/MirakSalama">GitHub profile <span aria-hidden="true" class="arrow">↗</span></a><a href="https://github.com/MirakSalama/miraksalama.github.io">Site source <span aria-hidden="true" class="arrow">↗</span></a></footer>
+</body></html>

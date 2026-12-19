@@ -47,7 +47,7 @@
 <figcaption>LFM3 1.7B <span>Six tasks · NPU only</span></figcaption></figure></div>
 <div class="detail"><section><h2>Where the time went</h2>
 <p>On a Ryzen 5 8645HS, the same six tasks took <strong>10.15 seconds</strong> in Phase 6, down from 13.87 seconds in Phase 5.1. Peak worker memory stayed at 2,016.6 MiB.</p>
-<p>Two prompts included three copies of the same source. Removing the repeats accounted for most of the savings. All six visible answers stayed the same. Five met the exact wording requested.</p>
+<p>Two prompts included three copies of the same source. The two tasks with repeated source text took 3.61 s combined, down from 7.34 s. The other four took essentially the same time. All six visible answers stayed the same. Five met the exact wording requested.</p>
 <p>This replay measured response time with a warm model. It doesn’t establish faster raw token generation or a general speedup on other prompts.</p>
 <a class="related" href="https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/PHASE6.md">Read the test method and results <span aria-hidden="true">↗</span></a></section>
 <aside><h2 class="eyebrow">Development preview</h2>

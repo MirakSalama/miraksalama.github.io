@@ -7,3 +7,4 @@ https://miraksalama.github.io/silicon-lab/
 https://miraksalama.github.io/system-bio-mon/
 https://miraksalama.github.io/smart-gpu-switcher/
 https://miraksalama.github.io/timezone-switcher/
+https://miraksalama.github.io/phoenix-core/xdna-1-in-practice/

@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Phoenix Core 1.0 | Local AI on AMD XDNA 1 NPUs</title>
-<meta name="description" content="Run local text and vision models on AMD Ryzen AI XDNA 1. See how Phoenix AI and Bionic used Phoenix Core 1.0 to answer the same LFM3 questions on Windows.">
+<meta name="description" content="Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.">
 <link rel="canonical" href="https://miraksalama.github.io/phoenix-core/">
 <meta property="og:title" content="Phoenix Core 1.0 | Local AI on AMD XDNA 1 NPUs">
-<meta property="og:description" content="Run local text and vision models on AMD Ryzen AI XDNA 1. See how Phoenix AI and Bionic used Phoenix Core 1.0 to answer the same LFM3 questions on Windows.">
+<meta property="og:description" content="Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.">
 <meta property="og:url" content="https://miraksalama.github.io/phoenix-core/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Karim Salama">
 <link rel="icon" href="/ks.svg" type="image/svg+xml">
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Phoenix Core","description":"Run local text and vision models on AMD Ryzen AI XDNA 1. See how Phoenix AI and Bionic used Phoenix Core 1.0 to answer the same LFM3 questions on Windows.","url":"https://miraksalama.github.io/phoenix-core/","author":{"@type":"Person","name":"Karim Salama","url":"https://github.com/MirakSalama"},"@type":"SoftwareSourceCode","codeRepository":"https://github.com/MirakSalama/phoenix-core","runtimePlatform":"Windows","targetProduct":{"@type":"SoftwareApplication","name":"Phoenix Core","operatingSystem":"Windows","applicationCategory":"DeveloperApplication","softwareVersion":"1.0.0"},"programmingLanguage":["Python","C++","C#"],"keywords":"AMD XDNA 1, Hawk Point, Windows, local AI inference, NPU, Ryzen AI, Phoenix Flow, LFM3, Bionic, local OpenAI-compatible API","dateModified":"2026-12-20"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "name": "Phoenix Core", "description": "Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.", "url": "https://miraksalama.github.io/phoenix-core/", "author": {"@type": "Person", "name": "Karim Salama", "url": "https://github.com/MirakSalama"}, "@type": "SoftwareSourceCode", "codeRepository": "https://github.com/MirakSalama/phoenix-core", "runtimePlatform": "Windows", "targetProduct": {"@type": "SoftwareApplication", "name": "Phoenix Core", "operatingSystem": "Windows", "applicationCategory": "DeveloperApplication", "softwareVersion": "1.0.0"}, "programmingLanguage": ["Python", "C++", "C#"], "keywords": "AMD XDNA 1, Hawk Point, Windows, local AI inference, NPU, Ryzen AI, Phoenix Flow, LFM3, Bionic, local OpenAI-compatible API", "dateModified": "2026-12-20"}</script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Phoenix Core 1.0 | Local AI on AMD XDNA 1 NPUs">
-<meta name="twitter:description" content="Run local text and vision models on AMD Ryzen AI XDNA 1. See how Phoenix AI and Bionic used Phoenix Core 1.0 to answer the same LFM3 questions on Windows.">
+<meta name="twitter:description" content="Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -45,7 +45,8 @@
 <path d="M315 221v6h132v-6" fill="none" stroke="#efbd86"/>
 <text x="447" y="257" font-size="17" fill="#efbd86" text-anchor="end">176 tokens saved</text></g></svg>
 <figcaption>LFM3 1.7B <span>Six tasks · NPU only</span></figcaption></figure></div>
-<div class="detail"><section><h2>One conversation in two apps</h2>
+<div class="detail"><section><h2 id="bonsai">One model, three clients</h2><p>All three clients returned identical tokens for the first five primes. On the same 4B prompt, the generation rate varied by just 0.04%. Core uses the 225 engine for 2B and the fused 226 path for 4B, 9B and 27B.</p><p><a class="related" href="/silicon-lab/#226">Replay Experiment 226 →</a> · <a class="related" href="https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/bonsai226/RESULTS.md">Results and method</a></p>
+<h2>One conversation in two apps</h2>
 <p>A bakery changed its installer entrance. Could both apps follow the update and remember who was assigned? The compiled Phoenix AI engine and the <a href="/phoenix-xdna1-runtime/">Bionic desktop service</a> both answered <strong>East entrance</strong>, then <strong>Karim</strong>.</p>
 <p>On the Ryzen 5 8645HS, LFM3 1.7B processed the prompt on 20 NPU tiles. Bionic reused 184 tokens for the follow-up. This two-turn check tested consistency. It did not measure general model accuracy.</p>
 <p><a class="related" href="https://github.com/MirakSalama/phoenix-core/blob/main/Phoenix%20Core/qa/consolidation-1.0/RESULTS.md">Read the 1.0 validation record ↗</a></p>

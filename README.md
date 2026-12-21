@@ -9,6 +9,7 @@
 - [System Bio Mon](https://miraksalama.github.io/system-bio-mon/) · [Repository](https://github.com/MirakSalama/System-Bio-Mon)
 - [Smart GPU Switcher](https://miraksalama.github.io/smart-gpu-switcher/) · [Repository](https://github.com/MirakSalama/Smart-GPU-Switcher)
 - [Timezone Switcher](https://miraksalama.github.io/timezone-switcher/) · [Repository](https://github.com/MirakSalama/TimezoneSwitcher)
+- [Fold](https://miraksalama.github.io/fold/) · [Repository](https://github.com/MirakSalama/Fold)
 
 ## Silicon Lab
 

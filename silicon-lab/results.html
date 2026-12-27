@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Windows XDNA 1 results 227–256 | Silicon Lab</title>
-<meta name="description" content="Compare Windows XDNA 1 research: INT4 streaming, attention, dictation, long-context prefill, and the Rust v1 runtime. Includes the XRT starter kit.">
+<meta name="description" content="Compare Windows XDNA 1 research: INT4 streaming, attention, dictation, long-context prefill, and the Rust v1.1 runtime. Includes the XRT starter kit.">
 <link rel="canonical" href="https://miraksalama.github.io/silicon-lab/results.html">
 <meta property="og:title" content="Windows XDNA 1 · Results 227–256">
 <meta property="og:url" content="https://miraksalama.github.io/silicon-lab/results.html">
@@ -24,8 +24,17 @@ article{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.8rem;padding:
 </style></head>
 <body><nav><a href="./">← Silicon Lab</a><button id="theme" type="button">Light mode</button></nav>
 <main><header><div><small>RYZEN 5 8645HS &nbsp; / &nbsp; XDNA 1</small><h1>Where the time goes</h1>
-<p>Experiments 227–256 · 27 December 2026</p></div>
+<p>Experiments 227–259 · 27 December 2026</p></div>
 <div class="lead"><small>START HERE &nbsp; / &nbsp; 234</small><p><strong>31 exact matrix products</strong></p><p>Build one signed INT8 test on Windows and compare the full output. Requires an existing IRON and XRT setup.</p><a href="https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/234/RESULTS.md">Run the XRT starter kit →</a></div></header>
+<section aria-labelledby="rust-259"><small>257–259 &nbsp; / &nbsp; RUST V1.1.0 · SOURCE ONLY</small><h2 id="rust-259">Phoenix Fusion brings first text forward</h2>
+<p>One Windows Ryzen 5 8645HS, XDNA 1, Performance mode, 16 tiles and Qwen2.5-0.5B-Instruct Q4_K_M. Combining paired gate/up and SiLU saved 96 submissions per paired prompt step across 24 layers. The earlier two-operation integer control used a different workload.</p>
+<div class="compare" tabindex="0" role="region" aria-label="Fusion matched results"><table><caption>Seconds to first text after readiness</caption><thead><tr><th>Input</th><th>Rust v1.0</th><th>Rust v1.1</th><th>Reduction</th></tr></thead><tbody>
+<tr><td>45 fresh · composer</td><td>4.399</td><td>4.092</td><td>6.98%</td></tr>
+<tr><td>72 with 52 reused · composer</td><td>2.165</td><td>2.045</td><td>5.57%</td></tr>
+<tr><td>1,067 fresh · pipe</td><td>177.527</td><td>169.227</td><td>4.68%</td></tr>
+</tbody></table></div>
+<p>Short rows show medians from two staged Phoenix AI composer runs per arm. The long row is one desktop pipe pair. All four runs matched IDs, EOS and answers and passed the seven UI scenarios after correcting an offscreen refusal in both previews. Long prompts remain slow. Scalar decode is unchanged. No installed app qualification.</p>
+<p><a href="https://github.com/MirakSalama/phoenix-core/tree/24c2afe869cbc5762e4203d4772cb704da88908a/releases/rust-v1.1.0">Reviewed source</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/24c2afe869cbc5762e4203d4772cb704da88908a/research/257-259.md">Measurements and credits</a> · <a href="https://github.com/MirakSalama/phoenix-core/releases/tag/rust-v1.1.0">Release notes</a> · <a href="/phoenix-core/">Phoenix Core</a></p></section>
 <section aria-labelledby="rust-256"><small>253–256 &nbsp; / &nbsp; RUST V1.0.0 · SOURCE ONLY</small><h2 id="rust-256">Shorter waits on the same NPU</h2>
 <p>Windows Ryzen 5 8645HS, 16 tiles, Performance mode, Qwen2.5-0.5B-Instruct Q4_K_M. Rust v1 selects a smaller attention window when both queries fit.</p>
 <div class="compare" tabindex="0" role="region" aria-label="Rust v1 matched results"><table><caption>Median seconds to first text on the loaded pipe</caption><thead><tr><th>Input</th><th>252</th><th>Rust v1</th><th>Reduction</th></tr></thead><tbody>

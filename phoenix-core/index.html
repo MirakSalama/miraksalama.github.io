@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Phoenix Core | Rust developer preview for AMD XDNA 1</title>
-<meta name="description" content="Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.">
+<title>Phoenix Core | Rust v1 for Windows XDNA 1</title>
+<meta name="description" content="Build Phoenix Core Rust v1 for Windows XDNA 1. Source only, tested with Qwen2.5 0.5B Q4_K_M on one Ryzen 5 8645HS.">
 <link rel="canonical" href="https://miraksalama.github.io/phoenix-core/">
-<meta property="og:title" content="Phoenix Core 1.0 | Local AI on AMD XDNA 1 NPUs">
-<meta property="og:description" content="Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.">
+<meta property="og:title" content="Phoenix Core Rust v1 | Windows XDNA 1">
+<meta property="og:description" content="Build Phoenix Core Rust v1 for Windows XDNA 1. Source only, tested with Qwen2.5 0.5B Q4_K_M on one Ryzen 5 8645HS.">
 <meta property="og:url" content="https://miraksalama.github.io/phoenix-core/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Karim Salama">
 <link rel="icon" href="/ks.svg" type="image/svg+xml">
 <script src="/theme.js"></script>
 <link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "name": "Phoenix Core", "description": "Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.", "url": "https://miraksalama.github.io/phoenix-core/", "author": {"@type": "Person", "name": "Karim Salama", "url": "https://github.com/MirakSalama"}, "@type": "SoftwareSourceCode", "codeRepository": "https://github.com/MirakSalama/phoenix-core", "runtimePlatform": "Windows", "targetProduct": {"@type": "SoftwareApplication", "name": "Phoenix Core", "operatingSystem": "Windows", "applicationCategory": "DeveloperApplication", "softwareVersion": "1.0.0"}, "programmingLanguage": ["Python", "C++", "C#"], "keywords": "AMD XDNA 1, Hawk Point, Windows, local AI inference, NPU, Ryzen AI, Phoenix Flow, LFM3, Bionic, local OpenAI-compatible API", "dateModified": "2026-12-20"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "name": "Phoenix Core", "description": "Build Phoenix Core Rust v1 for Windows XDNA 1. Source only, tested with Qwen2.5 0.5B Q4_K_M on one Ryzen 5 8645HS.", "url": "https://miraksalama.github.io/phoenix-core/", "author": {"@type": "Person", "name": "Karim Salama", "url": "https://github.com/MirakSalama"}, "@type": "SoftwareSourceCode", "codeRepository": "https://github.com/MirakSalama/phoenix-core", "runtimePlatform": "Windows", "targetProduct": {"@type": "SoftwareApplication", "name": "Phoenix Core", "operatingSystem": "Windows", "applicationCategory": "DeveloperApplication", "softwareVersion": "1.0.0"}, "programmingLanguage": ["Python", "C++", "C#"], "keywords": "AMD XDNA 1, Hawk Point, Windows, local AI inference, NPU, Ryzen AI, Phoenix Flow, LFM3, Bionic, local OpenAI-compatible API", "dateModified": "2026-12-20"}</script>
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Phoenix Core 1.0 | Local AI on AMD XDNA 1 NPUs">
-<meta name="twitter:description" content="Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.">
+<meta name="twitter:title" content="Phoenix Core Rust v1 | Windows XDNA 1">
+<meta name="twitter:description" content="Build Phoenix Core Rust v1 for Windows XDNA 1. Source only, tested with Qwen2.5 0.5B Q4_K_M on one Ryzen 5 8645HS.">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,8 +28,8 @@
 <div class="hero inner"><div><p class="eyebrow">AMD Ryzen AI / 04</p>
 <h1>Phoenix Core</h1>
 <p class="kicker">A local AI runtime for first-generation AMD XDNA NPUs</p>
-<p class="lead">Phoenix AI and Bionic can now answer through the same local engine. Phoenix Core runs language and vision models on first-generation AMD Ryzen AI NPUs and exposes a local OpenAI-compatible API.</p>
-<div class="actions"><a href="https://github.com/MirakSalama/phoenix-core/tree/main/previews/a3-dp1" class="go">Rust developer preview 1 <span aria-hidden="true">↗</span></a><a href="https://github.com/MirakSalama/phoenix-core">Repository <span aria-hidden="true">↗</span></a><a href="/silicon-lab/">Explore Silicon Lab <span aria-hidden="true">→</span></a><a href="https://github.com/MirakSalama/phoenix-core/issues/1">Join the discussion <span aria-hidden="true">↗</span></a></div></div>
+<p class="lead">Rust v1 is a source-only developer release for local text generation. We verified Qwen2.5 0.5B Instruct Q4_K_M on one Windows Ryzen 5 8645HS with 2,048 total positions. Supply the model and build tools locally.</p>
+<div class="actions"><a href="https://github.com/MirakSalama/phoenix-core/tree/44b4526b89f2243c646e8c79e7b7143c4d879816/releases/rust-v1.0.0" class="go">Rust v1 source <span aria-hidden="true">↗</span></a><a href="https://github.com/MirakSalama/phoenix-core">Repository <span aria-hidden="true">↗</span></a><a href="/silicon-lab/">Explore Silicon Lab <span aria-hidden="true">→</span></a><a href="https://github.com/MirakSalama/phoenix-core/issues/1">Join the discussion <span aria-hidden="true">↗</span></a></div></div>
 <figure><svg viewBox="0 0 480 292" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="plotTitle plotDesc">
 <title id="plotTitle">Uncached input across six LFM3 tasks</title><desc id="plotDesc">Phase 5.1 processed 548 tokens. Phase 6 processed 372, a saving of 176 tokens.</desc>
 <defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".9" fill="#31515a"/></pattern></defs>
@@ -45,9 +45,15 @@
 <path d="M315 221v6h132v-6" fill="none" stroke="#efbd86"/>
 <text x="447" y="257" font-size="17" fill="#efbd86" text-anchor="end">176 tokens saved</text></g></svg>
 <figcaption>LFM3 1.7B <span>Six tasks · NPU only</span></figcaption></figure></div>
-<div class="detail"><section id="xdna1-research"><h2>Rust developer preview 1 · A3/DP1</h2>
+<div class="detail"><section id="xdna1-research"><h2>Rust v1.0.0 · Windows XDNA 1</h2>
+<p>Adaptive history reduced median first text from 4.978 to 4.396 seconds fresh and from 2.398 to 2.165 seconds warm compared with 252. The 1,067-token prompt still took 177.449 seconds. Both seven-scenario checks passed in an isolated Phoenix AI preview. No installer, device binaries or model are distributed.</p>
+<p><a href="https://github.com/MirakSalama/phoenix-core/tree/44b4526b89f2243c646e8c79e7b7143c4d879816/releases/rust-v1.0.0">Reviewed source · 42 files</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/44b4526b89f2243c646e8c79e7b7143c4d879816/releases/rust-v1.0.0/REPRODUCE.md">Windows setup</a> · <a href="https://miraksalama.github.io/silicon-lab/results.html#rust-256">Matched results</a></p>
+<h3>Earlier Rust developer preview 1 · A3/DP1</h3>
 <p><strong>Published 27 December 2026 · source only.</strong> The first Rust preview is available as a separately reviewed 42-file source tree under existing component-specific terms. It is locally qualified on one Windows Ryzen 5 8645HS with the exact Qwen2.5 0.5B Instruct Q4_K_M model. The historical 1.0 snapshot stays intact. No executable, installer, weights or device image is bundled.</p>
 <p><a href="https://github.com/MirakSalama/phoenix-core/tree/main/previews/a3-dp1">Inspect the source preview →</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/main/previews/a3-dp1/REPRODUCE.md">Build and local qualification guide →</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/main/previews/a3-dp1/CREDITS.md">Credits and terms →</a></p>
+<h3>Experiments 253–256 · Rust v1 qualification</h3>
+<p>Adaptive history reduced time to first text in isolated Rust tests on one Windows laptop. First pipe text arrived 11.7% earlier fresh and 9.7% earlier warm versus 252 in Performance mode on one Ryzen 5 8645HS. In an isolated Phoenix AI preview, first rendered text took 4.383 / 2.161 seconds fresh / warm via the ordinary composer. One automated UI run, no installed application claim. A separate packed-weight experiment missed the accuracy target. The published A3 source preview is unchanged.</p>
+<p><a href="/silicon-lab/results.html#rust-256">Silicon Lab measurements</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/main/research/253-256.md">Research details</a></p>
 <h3>Experiments 251–252 · session ownership and KV layout</h3>
 <p>A later isolated Rust candidate completed <strong>568,602 NPU commands</strong> with zero reported errors on the same PC. Exact session separation, cancellation and retry passed. Lossless compact KV snapshots and split reads were slower in measured wall time, so neither was promoted. Shared-client integration remains open. <a href="https://github.com/MirakSalama/phoenix-core/blob/main/research/251-252.md">Read the full research note →</a></p>
 <h3>Experiments 244–250</h3>

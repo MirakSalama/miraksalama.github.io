@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Windows XDNA 1 results 227–250 | Silicon Lab</title>
+<title>Windows XDNA 1 results 227–252 | Silicon Lab</title>
 <meta name="description" content="Compare Windows XDNA 1 research: INT4 streaming, attention, dictation, long-context prefill, and the local Rust DP1 runtime. Includes the XRT starter kit.">
 <link rel="canonical" href="https://miraksalama.github.io/silicon-lab/results.html">
 <meta property="og:title" content="Windows XDNA 1 · Results 227–250">
@@ -24,7 +24,7 @@ article{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.8rem;padding:
 </style></head>
 <body><nav><a href="./">← Silicon Lab</a><button id="theme" type="button">Light mode</button></nav>
 <main><header><div><small>RYZEN 5 8645HS &nbsp; / &nbsp; XDNA 1</small><h1>Where the time goes</h1>
-<p>Experiments 227–250 · 26 December 2026</p></div>
+<p>Experiments 227–252 · 27 December 2026</p></div>
 <div class="lead"><small>START HERE &nbsp; / &nbsp; 234</small><p><strong>31 exact matrix products</strong></p><p>Build one signed INT8 test on Windows and compare the full output. Requires an existing IRON and XRT setup.</p><a href="https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/234/RESULTS.md">Run the XRT starter kit →</a></div></header>
 <section aria-labelledby="rust-dp1"><small>244–250 &nbsp; / &nbsp; RUST-FIRST CORE</small><h2 id="rust-dp1">From kernel experiments to a reproducible runtime</h2>
 <p>One Windows Ryzen 5 8645HS, XDNA 1, 16 compute tiles, Performance mode, exact Qwen2.5 0.5B Instruct Q4_K_M. The published source-only A3/DP1 Rust developer preview supports 2,048 total positions, verified prefix reuse, real incremental text, and explicit refusal without CPU/GPU inference fallback.</p>
@@ -41,6 +41,9 @@ article{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.8rem;padding:
 <p>Both turns returned the expected raw IDs and EOS. Readiness with existing local qualification was 6.543 s; first-text timing excludes readiness. Cancellation, retry, exact context-overflow refusal and scope switching passed. The smoke worker completed 68,515 NPU submissions without errors, observed on columns 1–4. Two clean host builds were byte-identical using the same locally verified device programs. These are one-PC results, not independent hardware certification or GUI measurements.</p>
 <p><strong>DP1 source preview published 27 December 2026.</strong> The reviewed 42-file tree preserves existing terms and notices; no compiled binaries or model assets. <a href="https://github.com/MirakSalama/phoenix-core/tree/main/previews/a3-dp1">Inspect the Rust source →</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/main/previews/a3-dp1/REPRODUCE.md">Build and qualify locally →</a></p>
 <p><a href="https://github.com/MirakSalama/phoenix-core/blob/main/research/244-250.md">Experiments 244–250: full methodology, limitations and credits →</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/main/ROADMAP.md">Rust-first development roadmap →</a> · <a href="https://github.com/tibrezus/xdna-npu-toolkit/pull/196">Independent Linux benchmark-methodology correction →</a></p></section>
+<section aria-labelledby="rust-252"><small>251–252 &nbsp; / &nbsp; SESSION OWNERSHIP</small><h2 id="rust-252">When less data does not mean less waiting</h2>
+<p>Two captured KV layers reconstructed 3,998 rows exactly with 87.5% less snapshot payload, but packing and restoring took about 67% longer. A separate two-worker route halved scheduled KV ranges and matched 50,176 sampled real values per pass; inclusive wall time was 3.04% slower. Neither change entered the inference path.</p>
+<p>A separate Rust session candidate completed 568,602 NPU commands without reported errors. Fresh short and warm headless first text took 5.026 s and 2.439 s; the matched process comparison does not establish a useful sustained speed gain. Explicit per-session cache ownership is the benefit. No shared-client or new binary release.</p><p><a href="https://github.com/MirakSalama/phoenix-core/blob/main/research/251-252.md">Read the measurements, rejected candidates and credits →</a></p></section>
 <section aria-labelledby="delivery"><small>242–243 &nbsp; / &nbsp; STAGED WORKER</small><h2 id="delivery">How soon does Phoenix AI receive text?</h2>
 <p>The first words arrived 1.39 seconds earlier. The full answer took 0.38 seconds less. Four matched rounds used the same Qwen2.5 0.5B file on 16 XDNA 1 tiles.</p>
 <div class="compare"><table><thead><tr><th>Client event</th><th>RC12</th><th>Paired</th><th>Paired + streaming</th></tr></thead><tbody>

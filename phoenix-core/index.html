@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Phoenix Core 1.0 | Local AI on AMD XDNA 1 NPUs</title>
+<title>Phoenix Core | Rust developer preview for AMD XDNA 1</title>
 <meta name="description" content="Run local text and vision models on AMD XDNA 1. Compare Ternary Bonsai on Phoenix Core, Phoenix AI and Bionic with measured speed and memory use.">
 <link rel="canonical" href="https://miraksalama.github.io/phoenix-core/">
 <meta property="og:title" content="Phoenix Core 1.0 | Local AI on AMD XDNA 1 NPUs">
@@ -48,6 +48,8 @@
 <div class="detail"><section id="xdna1-research"><h2>Rust developer preview 1 · A3/DP1</h2>
 <p><strong>Published 27 December 2026 · source only.</strong> The first Rust preview is available as a separately reviewed 42-file source tree under existing component-specific terms. It is locally qualified on one Windows Ryzen 5 8645HS with the exact Qwen2.5 0.5B Instruct Q4_K_M model. The historical 1.0 snapshot stays intact. No executable, installer, weights or device image is bundled.</p>
 <p><a href="https://github.com/MirakSalama/phoenix-core/tree/main/previews/a3-dp1">Inspect the source preview →</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/main/previews/a3-dp1/REPRODUCE.md">Build and local qualification guide →</a> · <a href="https://github.com/MirakSalama/phoenix-core/blob/main/previews/a3-dp1/CREDITS.md">Credits and terms →</a></p>
+<h3>Experiments 251–252 · session ownership and KV layout</h3>
+<p>A later isolated Rust candidate completed <strong>568,602 NPU commands</strong> with zero reported errors on the same PC. Exact session separation, cancellation and retry passed. Lossless compact KV snapshots and split reads were slower in measured wall time, so neither was promoted. Shared-client integration remains open. <a href="https://github.com/MirakSalama/phoenix-core/blob/main/research/251-252.md">Read the full research note →</a></p>
 <h3>Experiments 244–250</h3>
 <p>A change to attention reduced the wait for first text by 8.89% on one Ryzen 5 8645HS with Qwen2.5 0.5B Instruct Q4_K_M. The 1,877-token synthetic prompt still took over seven minutes, and the warm tool-result answer failed its strict check.</p>
 <p>In a separate headless check of a private worker, first text took 5.07 seconds for a short question and 2.43 seconds for the follow-up, after 6.54 seconds of startup with local validation already complete. The follow-up reused 52 of 72 input positions.</p>

@@ -26,6 +26,14 @@ article{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:.8rem;padding:
 <main><header><div><small>RYZEN 5 8645HS &nbsp; / &nbsp; XDNA 1</small><h1>Where the time goes</h1>
 <p>Experiments 227–259 · 27 December 2026</p></div>
 <div class="lead"><small>START HERE &nbsp; / &nbsp; 234</small><p><strong>31 exact matrix products</strong></p><p>Build one signed INT8 test on Windows and compare the full output. Requires an existing IRON and XRT setup.</p><a href="https://github.com/MirakSalama/xdna-first-gen-is-alive/blob/main/results/234/RESULTS.md">Run the XRT starter kit →</a></div></header>
+<section aria-labelledby="liquid-260"><small>260 &amp; FOLLOW-UP &nbsp; / &nbsp; DEVELOPMENT WORKERS</small><h2 id="liquid-260">Liquid generation after first text</h2>
+<p>Three Rust workers on one Windows Ryzen 5 8645HS in Performance mode. Each result is the median of two runs in a single conversation. The clock ran from the first visible token to the last, excluding loading and prompt processing.</p>
+<div class="compare" tabindex="0" role="region" aria-label="Liquid generation rates"><table><caption>Visible tokens per second</caption><thead><tr><th>Model</th><th>Radio story</th><th>Kite story</th></tr></thead><tbody>
+<tr><th scope="row">LFM2.5 230M</th><td>105.65</td><td>106.54</td></tr>
+<tr><th scope="row">LFM2.5 350M</th><td>68.31</td><td>69.25</td></tr>
+<tr><th scope="row">LFM3 1.7B · raw stream</th><td>18.48</td><td>18.76</td></tr></tbody></table></div>
+<p>Across four chats, sharing vocabulary weights raised combined throughput from 44.50 to 50.39 tokens/s including prompts. Sequential Rust replies reached 64.21 on the same requests. These research profiles are outside the v1.1.0 release.</p>
+<p><a href="https://github.com/MirakSalama/phoenix-core/blob/7c61fefae97e163718e8c860b2fb013ff72673bc/research/260-liquid.md">Read the controls and limitations</a></p></section>
 <section aria-labelledby="rust-259"><small>257–259 &nbsp; / &nbsp; RUST V1.1.0 · SOURCE ONLY</small><h2 id="rust-259">Phoenix Fusion brings first text forward</h2>
 <p>One Windows Ryzen 5 8645HS, XDNA 1, Performance mode, 16 tiles and Qwen2.5-0.5B-Instruct Q4_K_M. Combining paired gate/up and SiLU saved 96 submissions per paired prompt step across 24 layers. The earlier two-operation integer control used a different workload.</p>
 <div class="compare" tabindex="0" role="region" aria-label="Fusion matched results"><table><caption>Seconds to first text after readiness</caption><thead><tr><th>Input</th><th>Rust v1.0</th><th>Rust v1.1</th><th>Reduction</th></tr></thead><tbody>
